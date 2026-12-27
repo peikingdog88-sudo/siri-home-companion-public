@@ -1,6 +1,6 @@
 #!/bin/bash
 # 检查这台 Mac 能不能在局域网里看到/连上 HomePod。
-# 用法: ./check_homepod.sh [HomePod 名称，默认 HomePod；也可以传主机名 woshi.local]
+# 用法: ./check_homepod.sh [HomePod 名称，默认 HomePod；也可以传主机名 homepod.local]
 set -u
 
 NAME="${1:-HomePod}"
@@ -16,7 +16,7 @@ wait 2>/dev/null || true
 HOST=""
 # 名称 -> 主机名映射（按需修改）
 case "$NAME" in
-  HomePod|woshi|woshi.local) HOST="woshi.local" ;;
+  HomePod|homepod|homepod.local) HOST="homepod.local" ;;
   *.local) HOST="$NAME" ;;
   *) HOST="$NAME.local" ;;
 esac
@@ -30,7 +30,7 @@ echo "== 3. 本机网络 =="
 echo "默认路由:"; route -n get default 2>/dev/null | grep -E 'gateway|interface' || true
 LOCAL_IP=$(ipconfig getifaddr en0 2>/dev/null || true)
 echo "en0 地址: ${LOCAL_IP:-未知}"
-SUBNET=$(echo "${LOCAL_IP:-192.168.1.79}" | awk -F. '{print $1"."$2"."$3}')
+SUBNET=$(echo "${LOCAL_IP:-<mac-ip>}" | awk -F. '{print $1"."$2"."$3}')
 echo "网段: ${SUBNET}.0/24"
 echo "网关 ping:"; GW=$(route -n get default 2>/dev/null | awk '/gateway:/{print $2}'); ping -c 1 -W 1500 "${GW:-${SUBNET}.1}" >/dev/null 2>&1 && echo OK || echo FAIL
 

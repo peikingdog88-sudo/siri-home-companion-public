@@ -13,7 +13,7 @@ Requires the optional `pyatv` dependency and a one-time pairing:
     python3 scripts/play_homepod.py --audio /tmp/audio/morning.m4a --name HomePod --volume 45
 
 HomePod must be reachable on the same LAN. Right now this Mac cannot ping
-192.168.1.90 (client isolation / different network), so this script cannot be
+<homepod-ip> (client isolation / different network), so this script cannot be
 verified until the network is fixed or a host on the HomePod LAN is used.
 """
 from __future__ import annotations
