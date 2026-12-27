@@ -17,7 +17,8 @@
 
 ## 试听
 
-- [demo/morning-demo.m4a](demo/morning-demo.m4a)（约 84 秒；睡眠/日程/通知/天气均为模拟数据，开头有说明）
+- [demo/morning-demo.mp3](demo/morning-demo.mp3)（约 84 秒；MP3，兼容性更好；睡眠/日程/通知/天气均为模拟数据，开头有说明）
+- [demo/morning-demo.m4a](demo/morning-demo.m4a)（同内容 m4a）
 - 文字稿：[demo/briefing-demo.txt](demo/briefing-demo.txt)
 
 ## 快速运行（需要 macOS 做 TTS）

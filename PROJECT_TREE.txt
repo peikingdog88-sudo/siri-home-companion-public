@@ -1,0 +1,24 @@
+Siri 晨间管家 · 公开脱敏镜像（siri-home-companion-public）
+手机首页：https://peikingdog88-sudo.github.io/siri-home-companion-public/
+
+README.md            项目说明 / 能力 / 快速运行 / 验证状态
+STATUS.md            当前状态（公开脱敏版）
+PLAN.md              三天计划（公开摘要）
+index.html           手机首页（GitHub Pages）
+PROJECT_TREE.txt     本文件
+demo/                演示音频
+  morning-demo.mp3   约 84 秒，模拟数据，MP3 兼容性更好
+  morning-demo.m4a   同内容 m4a
+  briefing-demo.txt  演示文字稿
+  README.md
+scripts/             晨报/睡眠/混音/Apple 日历/Path B/日志/自测
+  morning_brief.py   睡眠+通知+日历+天气+AI/模板 -> briefing
+  sleep_report.py    Health XML/zip/TSV/JSON -> 昨晚睡眠报告
+  build_morning_audio.py  TTS+音乐+闹钟音 -> morning.m4a
+  apple_calendar.py  Mac 本地 Apple 日历读取
+  play_homepod.py    Path B: pyatv 串流（可选）
+  watch_siri_logs.py iCloud 日志读取
+  selftest.py        离线自测 19 项
+shortcuts/           12 个 .shortcut + 构建脚本（需 shortcutkit==3.2.0）
+research/            音乐/B 站/快捷指令/睡眠/唤醒/HomePod 独立能力/DSH 同步核查
+tests/               sample_sleep.xml（合成）
