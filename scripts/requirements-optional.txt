@@ -1,0 +1,4 @@
+# Path B (always-on host streaming to HomePod). Install only if you use play_homepod.py.
+pyatv>=0.16
+# Optional cloud TTS alternative to macOS `say`; the default pipeline uses `say`.
+# edge-tts>=7.0

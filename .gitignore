@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+logs/
+SiriLogs/
+briefing-out/
+morning-audio/
+*.m4a
+*.wav
+*.aiff
+*.aif
+__pycache__/
+*.pyc
+shortcuts/.*.unsigned.shortcut
