@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siri 晨间管家 · 项目目录</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; font: 16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:#0d1117; color:#e6edf3; }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 1.7rem; margin: 0 0 6px; }
+  h2 { font-size: 1.15rem; margin: 30px 0 10px; }
+  p, li { color:#c9d1d9; }
+  a { color:#58a6ff; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .badge { display:inline-block; font-size:.78rem; color:#7ee787; border:1px solid #238636; border-radius:999px; padding:2px 10px; margin-bottom:14px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:14px; padding:16px 18px; margin:14px 0; }
+  audio { width:100%; margin-top:10px; }
+  code { background:#21262d; padding:1px 6px; border-radius:5px; font-size:.9em; }
+  ul { padding-left: 1.25rem; }
+  .muted { color:#8b949e; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <div class="badge">公开脱敏镜像 · 手机可直接看</div>
+  <h1>Siri 晨间管家</h1>
+  <p>HomePod + iPhone 快捷指令 + Apple Watch + AI 晨报。目标是闹钟停止后 HomePod 播“音乐 + AI 晨报拼插”，数据来自睡眠、日历、通知、天气。</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">先听演示</h2>
+    <p class="muted">约 84 秒：钟声 → 轻音乐 → 3 段 TTS 晨报 → 音乐。睡眠/日程/通知/天气均为模拟数据，开头已说明。</p>
+    <audio controls preload="none" src="demo/morning-demo.m4a"></audio>
+    <p><a href="demo/briefing-demo.txt">演示文字稿</a> · <a href="demo/morning-demo.m4a">下载 m4a</a></p>
+  </div>
+
+  <h2>项目目录</h2>
+  <ul>
+    <li><a href="README.md">README</a> — 项目说明</li>
+    <li><a href="STATUS.md">STATUS</a> — 当前进度</li>
+    <li><a href="PLAN.md">PLAN</a> — 三天计划</li>
+    <li><a href="scripts/">scripts/</a> — 晨报、睡眠、混音、Apple 日历、Path B、自测</li>
+    <li><a href="shortcuts/">shortcuts/</a> — 12 个快捷指令与构建脚本</li>
+    <li><a href="research/">research/</a> — 音乐/B 站/快捷指令/睡眠/唤醒/HomePod 独立能力</li>
+    <li><a href="demo/">demo/</a> — 演示音频</li>
+  </ul>
+
+  <h2>现在能做什么 / 还差什么</h2>
+  <ul>
+    <li>✅ 离线部分：晨报、睡眠解析、TTS+音乐混音、Apple 本地日历、Path B 脚本、自测 19 项；12 个快捷指令结构校验。</li>
+    <li>✅ 演示音频、真实天气/模拟天气、Apple 本地日历临时事件读取。</li>
+    <li>⏳ 真机：iPhone 睡眠闹钟 Play on HomePod/关 Snooze/闹钟停止自动化、Shortcut 音频路由、Health 真实导出、Outlook 日历、Apple Watch/音乐、HomePod 网络隔离。</li>
+  </ul>
+
+  <h2>说明</h2>
+  <p class="muted">这是脱敏公开镜像：已去掉账号、邮箱、内网 IP/MAC、设备 ID、接入记录；完整版在私有仓库。GitHub 仓库：<a href="https://github.com/peikingdog88-sudo/siri-home-companion-public">siri-home-companion-public</a>。</p>
+  <p class="muted">HomePod 自己设闹钟是 HomePod 本地行为，不经过 iPhone；但自定义晨报/音乐拼插需要 iPhone 自动化或常开主机。详见 <a href="research/homepod-alone.md">HomePod 独立能力</a> 与 <a href="research/wake.md">唤醒流程</a>。</p>
+</main>
+</body>
+</html>
